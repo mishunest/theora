@@ -1,0 +1,45 @@
+.inputbox .input {
+  width: 100%;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inputbox .input input {
+  width: 100%;
+  padding: 5px;
+  background-color: transparent;
+  outline: none;
+  border: 1px solid var(--border);
+  color: var(--primary-text);
+  border-radius: 5px;
+  padding-top: 8px;
+  padding-top: 8px;
+}
+
+.inputbox .input input[type="color"] {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0;
+  background: transparent;
+}
+
+/* Chrome, Edge, Safari */
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: 3px solid var(--border);
+  border-radius: 5px;
+}
+
+/* Firefox */
+input[type="color"]::-moz-color-swatch {
+  border: 3px solid var(--border);
+  border-radius: 5px;
+}

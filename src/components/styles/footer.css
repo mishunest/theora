@@ -1,0 +1,44 @@
+.footer {
+  width: 100%;
+  display: flex;
+  padding: 5px 10px;
+  border-top: 1px solid var(--border);
+  gap: 5px;
+}
+
+.footer-text {
+  flex: 1;
+  font-weight: bold;
+  text-align: center;
+}
+
+.status {
+  color: var(--secondary-text);
+}
+
+.version {
+  color: var(--info);
+}
+
+.red {
+  color: red;
+}
+
+@media screen and (max-width: 767px) {
+  .editor .footer {
+    justify-content: center;
+  }
+
+  .editor .footer-text {
+    display: none;
+  }
+
+  .status,
+  .version {
+    flex: 1;
+  }
+
+  .status {
+    text-align: right;
+  }
+}
