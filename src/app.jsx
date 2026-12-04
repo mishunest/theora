@@ -173,7 +173,7 @@ const App = () => {
         <Router hook={useHashLocation}>
           {!isZenMode.value && <Sidebar />}
 
-          <Suspense fallback={<Loading/>}>
+          <Suspense fallback={<Loading />}>
             <Switch>
               <Route path="/" component={Home} />
               <Route path="/editor" component={Editor} />

@@ -100,13 +100,18 @@ const Settings = () => {
   });
 
   const deleteAllNote = () => {
-    showDialog("Delete All Notes", "Do You really Want to Delete All Notes").then(async (action) => {
-      if (action !== "ok") return;
+    showDialog("Delete All Notes", "Do You really Want to Delete All Notes").then(
+      async (action) => {
+        if (action !== "ok") return;
 
-      const [_, error] = await safeRun(async () => await deleteAllNotesDB(), "Failed to Delete Notes.");
+        const [_, error] = await safeRun(
+          async () => await deleteAllNotesDB(),
+          "Failed to Delete Notes.",
+        );
 
-      if (!error) showToolips("Notes Deleted Sucessfully");
-    });
+        if (!error) showToolips("Notes Deleted Sucessfully");
+      },
+    );
   };
   const exportNotes = async () => {
     const [_, error] = await safeRun(async () => {
@@ -132,17 +137,18 @@ const Settings = () => {
   const importNotes = async () => {
     const [data, error] = await safeRun(async () => {
       const fileOptions = {
-        type: [{
-          description: "Import VNotes Database Backup",
-          accept: {
-            "application/json": [".json"]
-          }
-        }],
-        multiple: false
+        type: [
+          {
+            description: "Import VNotes Database Backup",
+            accept: {
+              "application/json": [".json"],
+            },
+          },
+        ],
+        multiple: false,
       };
 
-
-      const [ fileHandle ] =  await window.showOpenFilePicker(fileOptions);
+      const [fileHandle] = await window.showOpenFilePicker(fileOptions);
 
       const file = await fileHandle.getFile();
 

@@ -70,7 +70,7 @@ export const exportDatabase = async () => {
 
 export const importDatabase = async (file) => {
   await import("dexie-export-import");
-  
+
   return db.import(file, {
     overwriteValues: true,
     clearTablesBeforeImport: true,

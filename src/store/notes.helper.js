@@ -13,18 +13,18 @@ export const showToolips = (message, type = "info") => {
 
 export let dialogValue = null;
 export const showDialog = (title, desc, close) => {
-  dialogData.value = {isOpen: true, title, desc};
+  dialogData.value = { isOpen: true, title, desc };
 
   return new Promise((resolve) => {
-    if(!dialogValue) dialogValue = resolve;
+    if (!dialogValue) dialogValue = resolve;
   });
 };
 
 export let inputResult = null;
 export const askInput = (title, fields) => {
-  inputBoxData.value = {isOpen: true, title, fields};
+  inputBoxData.value = { isOpen: true, title, fields };
 
   return new Promise((resolve) => {
-    if(!inputResult) inputResult = resolve;
+    if (!inputResult) inputResult = resolve;
   });
 };

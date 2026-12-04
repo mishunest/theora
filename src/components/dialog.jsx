@@ -12,8 +12,8 @@ const Dialog = () => {
   const handleDialogInput = (e) => {
     const action = e.submitter?.value;
 
-    dialogData.value = { isOpen: false, title: "", desc: ""};
-    
+    dialogData.value = { isOpen: false, title: "", desc: "" };
+
     dialogValue(action);
     dialogValue = null;
   };

@@ -17,7 +17,7 @@ const InputBox = () => {
     const values = Array.from(formData.values());
 
     inputResult({ action, values });
-    inputBoxData.value = {isOpen: false, title: "", fields: [] };
+    inputBoxData.value = { isOpen: false, title: "", fields: [] };
     inputResult = null;
   };
 

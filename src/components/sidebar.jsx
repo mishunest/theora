@@ -35,7 +35,6 @@ const Sidebar = () => {
     isSidebarOpen.value = false;
   };
 
-  
   useEffect(() => {
     // We will kept it as it as.
     const subscription = notesQuery().subscribe({

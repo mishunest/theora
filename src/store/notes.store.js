@@ -9,8 +9,8 @@ export const isLoaded = signal(false);
 export const isZenMode = signal(false);
 export const isSidebarOpen = signal(false); // for mobile devices only
 export const toolipsData = signal({ type: "", message: "" }); // use type: info or type: alert to change the icon of toolips
-export const dialogData = signal({ isOpen: false, title: "", desc: ""});
-export const inputBoxData = signal({ isOpen: false, title: "", fields: []});
+export const dialogData = signal({ isOpen: false, title: "", desc: "" });
+export const inputBoxData = signal({ isOpen: false, title: "", fields: [] });
 export const shortcuts = signal(
   JSON.parse(localStorage.getItem("keyboard_shortcuts")) || {
     "ctrl+s": "note.save",
