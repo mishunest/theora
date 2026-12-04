@@ -73,24 +73,22 @@ const Editor = () => {
   const deleteNote = () => {
     if (currentOpenedNote.value == 0) return;
 
-    showDialog(
-      "Delete Note",
-      `Are you sure you want to delete "${title.value}"? This cannot be undone.`,
-      async (action) => {
-        if (action == "ok") {
-          const [data, error] = await safeRun(
-            async () => await deleteNoteDB(currentOpenedNote.value),
-          );
-          if (error) return;
+    showDialog("Delete Note",`Are you sure you want to delete "${title.value}"? This cannot be undone.`).then(async (action) => {
+      if (action !== "ok") return;
 
-          currentOpenedNote.value = 0;
-          title.value = "";
-          if (editorInstance) editorInstance.setContent("<p></p>", "start");
-          status.value = "Unsaved";
-          showToolips("Note deleted successfully");
-        }
-      },
-    );
+      const [data, error] = await safeRun(
+        async () => await deleteNoteDB(currentOpenedNote.value),
+      );
+
+      if (error) return;
+      if (editorInstance) editorInstance.setContent("<p></p>", "start");
+
+      currentOpenedNote.value = 0;
+      title.value = "";
+      status.value = "Unsaved";
+
+      showToolips("Note deleted successfully");
+    });
   };
 
   const saveNote = async () => {

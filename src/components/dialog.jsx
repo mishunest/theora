@@ -4,13 +4,17 @@ import { useSignalRef } from "@preact/signals/utils";
 import "./styles/dialog.css";
 
 import { dialogData } from "../store/notes.store.js";
+import { dialogValue } from "../store/notes.helper.js";
 
 const Dialog = () => {
   const dialogContainer = useSignalRef(null);
 
   const handleDialogInput = (e) => {
     const action = e.submitter?.value;
-    dialogData.value.onClose(action);
+
+    dialogData.value = { isOpen: false, title: "", desc: ""};
+    
+    dialogValue(action);
   };
 
   effect(() => {

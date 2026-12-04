@@ -10,7 +10,7 @@ export const safeRun = async (
     return [data, null];
   } catch (e) {
     console.error(e);
-    if (toolips) showToolips(e.message || customMessage, "alert");
+    if (toolips) showToolips(customMessage || e.message, "alert");
 
     return [null, e]; // error
   }

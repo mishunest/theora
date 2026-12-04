@@ -10,7 +10,7 @@
 - Add PDF Viewer
 - Add Drawing support
 - add PDF Export option
-- add Import option dialog
+- add Import option dialog (Mobile)
 - enhance Keyboard Shortcuts
 - Add Keyboard Settings rearrange
 - Make Build for Android
@@ -21,10 +21,10 @@
 - Add Folders
 - Create Desktop Binary
 - Implement SQLite In desktop Binary
-- add Toolips delay
 - Add better English Words
 - Make Toolips, Dialog, and askInput Promised based
 - Make File Picker Working in Mobiles
+- Update About and Readme.md
 
 <!-- Add your Questions here. -->
 <!-- @media (hover: hover) and (pointer: fine) { -->

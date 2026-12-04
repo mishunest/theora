@@ -100,13 +100,10 @@ const Settings = () => {
   });
 
   const deleteAllNote = () => {
-    showDialog("Delete All Notes", "Do You really Want to Delete All Notes", async (action) => {
-      if (action === "cancel") return;
+    showDialog("Delete All Notes", "Do You really Want to Delete All Notes").then(async (action) => {
+      if (action !== "ok") return;
 
-      const [_, error] = await safeRun(
-        async () => await deleteAllNotesDB(),
-        "Failed to Delete Notes.",
-      );
+      const [_, error] = await safeRun(async () => await deleteAllNotesDB(), "Failed to Delete Notes.");
 
       if (!error) showToolips("Notes Deleted Sucessfully");
     });
