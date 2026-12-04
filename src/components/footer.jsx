@@ -1,11 +1,9 @@
 import "./styles/footer.css";
 
-import { appVersion } from "../store/notes.store.js";
-
 const Footer = ({ status }) => {
   return (
     <footer className="footer">
-      <span className="version">{appVersion}</span>
+      <span className="version">{__APP_VERSION__}</span>
       <p className="footer-text">
         Made with <span className="red">❤</span> In India.
       </p>

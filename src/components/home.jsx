@@ -8,9 +8,6 @@ import "./styles/home.css";
 import { useLocation } from "wouter-preact";
 import { Plus } from "lucide-preact";
 
-// Custom Imports
-import { appVersion } from "../store/notes.store.js";
-
 const Home = () => {
   const [_, navigate] = useLocation();
 
@@ -23,9 +20,9 @@ const Home = () => {
       <button className="btn-primary" onClick={() => navigate("/editor")}>
         <Plus size={15} />
         <span>Create New Note</span>
-      </button>{" "}
+      </button>
       {/* noPageFound.css */}
-      <p>{appVersion}</p>
+      <p>{__APP_VERSION__}</p>
     </div>
   );
 };
