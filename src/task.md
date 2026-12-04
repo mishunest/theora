@@ -22,7 +22,6 @@
 - Create Desktop Binary
 - Implement SQLite In desktop Binary
 - Add better English Words
-- Make Toolips, Dialog, and askInput Promised based
 - Make File Picker Working in Mobiles
 - Update About and Readme.md
 
