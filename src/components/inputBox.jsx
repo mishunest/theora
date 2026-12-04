@@ -4,7 +4,7 @@ import { useSignal, effect } from "@preact/signals";
 import "./styles/inputBox.css";
 import "./styles/dialog.css";
 
-import { inputBoxData } from "../store/notes.store.js";
+import { inputBoxData, inputResult } from "../store/notes.store.js";
 
 const InputBox = () => {
   const container = useSignalRef(null);
@@ -16,7 +16,9 @@ const InputBox = () => {
     const formData = new FormData(e.target);
     const values = Array.from(formData.values());
 
-    inputBoxData.value.onClose(action, values);
+    inputResult({ action, values });
+    inputBoxData.value = {isOpen: false, title: "", fields: [] };
+    inputResult = null;
   };
 
   effect(() => {

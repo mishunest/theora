@@ -125,7 +125,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       action: () => {
         const fields = [{ type: "url", placeholder: "Enter Your Link", name: "Link" }];
 
-        askInput("Add Link", fields, (action, values) => {
+        askInput("Add Link", fields).then(({ action, values }) => {
           if (action === "ok" && values.length !== 0) {
             editorInstance.commands.toggleLink({ href: values[0] });
           }
@@ -144,7 +144,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       action: () => {
         const fields = [{ type: "url", placeholder: "Enter Your Image Url", name: "Image Url" }];
 
-        askInput("Add Image", fields, (action, values) => {
+        askInput("Add Image", fields).then(({action, values}) => {
           if (action === "ok" && values.length !== 0) {
             editorInstance.commands.insertImage({ src: values[0] });
           }
@@ -158,7 +158,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       action: () => {
         const fields = [{ type: "color", value: "#FFFFFF", name: "Color Picker" }];
 
-        askInput("Pick a Color", fields, (action, values) => {
+        askInput("Pick a Color", fields).then((action, values) => {
           if (action === "ok" && values.length !== 0) {
             editorInstance.commands.addTextColor({ color: values[0] });
           }
@@ -205,7 +205,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
           },
         ];
 
-        askInput("Create Table", fields, (action, values) => {
+        askInput("Create Table", fields).then(({action, values}) => {
           if (action === "ok" && values.length !== 0) {
             editorInstance.commands.insertTable({
               header: true,
