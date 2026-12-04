@@ -15,7 +15,6 @@ const Dialog = () => {
     dialogData.value = { isOpen: false, title: "", desc: "" };
 
     dialogValue(action);
-    dialogValue = null;
   };
 
   effect(() => {

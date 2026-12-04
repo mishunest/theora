@@ -16,7 +16,7 @@ export const showDialog = (title, desc, close) => {
   dialogData.value = { isOpen: true, title, desc };
 
   return new Promise((resolve) => {
-    if (!dialogValue) dialogValue = resolve;
+    dialogValue = resolve;
   });
 };
 
@@ -25,6 +25,6 @@ export const askInput = (title, fields) => {
   inputBoxData.value = { isOpen: true, title, fields };
 
   return new Promise((resolve) => {
-    if (!inputResult) inputResult = resolve;
+    inputResult = resolve;
   });
 };
