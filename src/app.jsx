@@ -86,7 +86,7 @@ const App = () => {
       if (e.ctrlKey || e.shiftKey || e.altKey) {
         // if any of this keys clicks then find the shortcut.
         // every shoftcut must start with ctrl or shift or alt key
-        // currently the keyboard shortcuts are only available for windows and linux, macos is not supported
+        // keyboard shortcuts are only available for windows and linux, macos is not supported
 
         let shortcut = [];
 

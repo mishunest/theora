@@ -6,14 +6,13 @@
 ### Vision for Version v.0.2.0
 
 - Optimize for performance.
-- Keyboard Shortcuts for MacOS
 - Add PDF Viewer
 - Add Drawing support
 - add PDF Export option
-- add Import option dialog (Mobile)
+- Make File Picker Working in Mobiles
 - enhance Keyboard Shortcuts
 - Add Keyboard Settings rearrange
-- Make Build for Android
+- Make Application a pwa
 - add a indicator add toolbar
 - Add Attachments
 - Enhance Share Option on Mobiles
@@ -22,7 +21,6 @@
 - Create Desktop Binary
 - Implement SQLite In desktop Binary
 - Add better English Words
-- Make File Picker Working in Mobiles
 - Update About and Readme.md
 
 <!-- Add your Questions here. -->
