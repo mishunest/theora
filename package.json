@@ -13,8 +13,10 @@
     "dexie": "^4.4.7",
     "dexie-export-import": "^4.4.2",
     "lucide-preact": "^1.60.0",
+    "perfect-freehand": "^1.2.3",
     "preact": "^10.29.8",
     "prosekit": "^0.23.1",
+    "roughjs": "^4.6.6",
     "split.js": "^1.6.5",
     "wouter-preact": "^3.13.0"
   },
