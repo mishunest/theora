@@ -29,6 +29,7 @@ import Sidebar from "./components/sidebar.jsx";
 const Editor = lazy(() => import("./components/editor.jsx"));
 const Settings = lazy(() => import("./components/settings.jsx"));
 const About = lazy(() => import("./components/about.jsx"));
+const Whiteboard = lazy(() => import("./components/whiteboard.jsx"));
 
 const App = () => {
   const startX = useSignalRef(0);
@@ -179,7 +180,7 @@ const App = () => {
               <Route path="/editor" component={Editor} />
               <Route path="/about" component={About} />
               <Route path="/settings" component={Settings} />
-              <Route path="/loading" component={Loading} />
+              <Route path="/whiteboard" component={Whiteboard} />
 
               {/*No Page Found Component */}
               <Route component={NoPageFound} />
