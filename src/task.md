@@ -12,11 +12,8 @@
 - Add Keyboard Settings rearrange
 - Make Application a pwa
 - Enhance Share Option on Mobiles
-- Allow Custom Themes
 - Add Folders
+- Update Settings Change
 - Add better English Words
 - Update About and Readme.md
 - Update Settings UI and more
-
-<!-- Add your Questions here. -->
-<!-- @media (hover: hover) and (pointer: fine) { -->

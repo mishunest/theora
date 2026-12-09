@@ -50,42 +50,43 @@ const SettingsCard = ({ name, settings }) => {
   return (
     <div className="settings-card">
       <h2 className="heading">{name}</h2>
-
-      {Object.entries(settings.value).map((setting) => (
-        <div className="setting">
-          <label>{setting[0]}</label>
-          {setting[1].type === "range" && (
-            <input
-              type="range"
-              value={setting[1].value}
-              min="0"
-              max={setting[1].max}
-              className="input"
-              name={setting[0]}
-              onMouseUp={handleInputChange}
-              onTouchend={handleInputChange}
-            />
-          )}
-          {setting[1].type === "color" && (
-            <input
-              type="color"
-              value={setting[1].value}
-              name={setting[0]}
-              onChange={handleColorChange}
-            />
-          )}
-          {setting[1].type === "switch" && (
-            <Switch value={setting[1].value} name={setting[0]} onChange={handleSwitchChange} />
-          )}
-          {setting[1].type === "select" && (
-            <select onChange={handleSelectChange} name={setting[0]} value={setting[1].value}>
-              {setting[1].options.map((value) => (
-                <option value={value}>{value}</option>
-              ))}
-            </select>
-          )}
-        </div>
-      ))}
+      <div className="settings-content">
+        {Object.entries(settings.value).map((setting) => (
+          <div className="setting">
+            <label>{setting[0]}</label>
+            {setting[1].type === "range" && (
+              <input
+                type="range"
+                value={setting[1].value}
+                min="0"
+                max={setting[1].max}
+                className="input"
+                name={setting[0]}
+                onMouseUp={handleInputChange}
+                onTouchend={handleInputChange}
+              />
+            )}
+            {setting[1].type === "color" && (
+              <input
+                type="color"
+                value={setting[1].value}
+                name={setting[0]}
+                onChange={handleColorChange}
+              />
+            )}
+            {setting[1].type === "switch" && (
+              <Switch value={setting[1].value} name={setting[0]} onChange={handleSwitchChange} />
+            )}
+            {setting[1].type === "select" && (
+              <select onChange={handleSelectChange} name={setting[0]} value={setting[1].value}>
+                {setting[1].options.map((value) => (
+                  <option value={value}>{value}</option>
+                ))}
+              </select>
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 };
@@ -166,24 +167,22 @@ const Settings = () => {
       <div className="settings-card">
         <h2 className="heading">Storage</h2>
 
-        <div className="setting" onClick={deleteAllNote}>
-          <p className="text">Delete All Notes</p>
-          <button className="settings-btn warning">Delete</button>
-        </div>
+        <div className="settings-content">
+          <div className="setting" onClick={deleteAllNote}>
+            <p className="text">Delete All Notes</p>
+            <button className="settings-btn warning">Delete</button>
+          </div>
 
-        <div className="setting" onClick={exportNotes}>
-          <p className="text">Export All Note</p>
-          <button className="settings-btn warning">Export</button>
-        </div>
+          <div className="setting" onClick={exportNotes}>
+            <p className="text">Export All Note</p>
+            <button className="settings-btn warning">Export</button>
+          </div>
 
-        <div className="setting" onClick={importNotes}>
-          <p className="text">Import Notes by File</p>
-          <button className="settings-btn warning">Import</button>
+          <div className="setting" onClick={importNotes}>
+            <p className="text">Import Notes by File</p>
+            <button className="settings-btn warning">Import</button>
+          </div>
         </div>
-      </div>
-
-      <div className="settings-card">
-        <p className="coming-soon">More Settings and Customizations are Coming Soon.</p>
       </div>
     </div>
   );
