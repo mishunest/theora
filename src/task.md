@@ -3,7 +3,11 @@
 
 ## Future Updates
 
-### Vision for Version v.0.2.0
+### Vision for Version v0.1.0
+- Get the core notes app ready
+- 
+
+### Vision for Version v0.2.0
 
 - Optimize for performance.
 - add PDF Export option
@@ -13,7 +17,7 @@
 - Make Application a pwa
 - Enhance Share Option on Mobiles
 - Add Folders
-- Update Settings Change
+- Update Settings Change effect
 - Add better English Words
 - Update About and Readme.md
-- Update Settings UI and more
+
