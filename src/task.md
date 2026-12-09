@@ -5,7 +5,7 @@
 
 ### Vision for Version v0.1.0
 - Get the core notes app ready
-- 
+
 
 ### Vision for Version v0.2.0
 
@@ -20,4 +20,5 @@
 - Update Settings Change effect
 - Add better English Words
 - Update About and Readme.md
+- Solve Editor Input Problem on Mobile
 
