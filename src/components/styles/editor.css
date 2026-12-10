@@ -17,6 +17,8 @@
   gap: 5px;
   padding: 5px 10px;
   padding-bottom: 0px;
+
+  border-bottom: 1px solid black;
 }
 
 .editor .title {
