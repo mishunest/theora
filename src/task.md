@@ -14,7 +14,7 @@
 - enhance Keyboard Shortcuts.
 - Add Keyboard Settings rearrange in settings
 - Rearrange Toolbar buttons
-- Make Application a pwa
+- Make Application a PWA
 - Add Folders
 - Update Settings Change effect
 - Add better English Words

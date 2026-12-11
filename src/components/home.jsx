@@ -17,7 +17,7 @@ const Home = () => {
       <h1>Welcome to VNotes</h1>
       <h3>You Notes Stays Yours.</h3>
       <p>A personal space for your thoughts, ideas, and everything worth remembering.</p>
-      <button className="btn-primary" onClick={() => navigate("/editor")}>
+      <button type="button" className="btn-primary" onClick={() => navigate("/editor")}>
         <Plus size={15} />
         <span>Create New Note</span>
       </button>

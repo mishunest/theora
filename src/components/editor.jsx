@@ -9,7 +9,7 @@ import { defineTextColor } from "prosekit/extensions/text-color";
 
 // Preact
 import { useEffect, useMemo } from "preact/hooks";
-import { useSignal, useSignalEffect } from "@preact/signals";
+import { useSignal } from "@preact/signals";
 import { useSignalRef } from "@preact/signals/utils";
 
 // Others
