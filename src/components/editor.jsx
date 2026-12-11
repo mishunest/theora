@@ -175,10 +175,10 @@ const Editor = () => {
           className="title"
           maxLength="30"
           placeholder="Title"
-          autocomplete="off"
           value={title.value}
           onChange={(e) => (title.value = e.target.value)}
         />
+        
         {!isZenMode.value && (
           <button aria-label="Delete Note" title="Trash" className="btn trash" onClick={deleteNote}>
             <Trash size={20} />
