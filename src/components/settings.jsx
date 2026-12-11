@@ -135,26 +135,22 @@ const Settings = () => {
     if (!error) showToolips("Notes Exported Successfully.");
   };
 
-  const importNotes = async () => {
-    const [data, error] = await safeRun(async () => {
-      const fileOptions = {
-        type: [
-          {
-            description: "Import VNotes Database Backup",
-            accept: {
-              "application/json": [".json"],
-            },
-          },
-        ],
-        multiple: false,
-      };
+  const importNotes = () => {
+    const input = document.createElement("input");
+    input.type = "file";
+    input.accept = ".json";
 
-      const [fileHandle] = await window.showOpenFilePicker(fileOptions);
+    input.onchange = async () => {
+      const [data, error] = await safeRun(async () => {
+        await importDatabase(input.files[0]);
+        showToolips("Notes Imported Sucessfully.");
+        
+      }, "Error While Opening File Manager");
+    };
 
-      const file = await fileHandle.getFile();
+    input.oncancel = () => showToolips("Action Canceled");
 
-      await importDatabase(file);
-    }, "Error While Opening File Manager");
+    input.click();
   };
 
   return (

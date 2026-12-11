@@ -24,6 +24,11 @@
   color: red;
 }
 
+/* Hide status from footer if it's about page */
+.about .status{
+  display: none;
+}
+
 @media screen and (max-width: 767px) {
   .editor .footer {
     justify-content: center;

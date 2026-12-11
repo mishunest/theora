@@ -122,7 +122,7 @@
 
 @media screen and (max-width: 767px) {
   .sidebar {
-    width: 90vw !important;
+    width: 95vw !important;
     position: fixed;
     top: 0px;
     left: 0px;

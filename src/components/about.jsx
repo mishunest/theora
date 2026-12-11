@@ -112,7 +112,7 @@ const About = () => {
         </div>
       </div>
 
-      <Footer status={{ value: "" }} />
+      <Footer />
     </div>
   );
 };

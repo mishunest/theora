@@ -7,7 +7,7 @@ const Footer = ({ status }) => {
       <p className="footer-text">
         Made with <span className="red">❤</span> In India.
       </p>
-      <span className="status">{status.value}</span>
+      <span className="status">{status?.value}</span>
     </footer>
   );
 };

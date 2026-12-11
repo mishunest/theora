@@ -10,9 +10,8 @@
 ### Vision for Version v0.2.0
 
 - Optimize for performance.
-- add PDF Export option
-- Make File Picker Working in Mobiles
-- enhance Keyboard Shortcuts
+- add PDF Export option.
+- enhance Keyboard Shortcuts.
 - Add Keyboard Settings rearrange
 - Make Application a pwa
 - Enhance Share Option on Mobiles
@@ -21,4 +20,3 @@
 - Add better English Words
 - Update About and Readme.md
 - Solve Editor Input Problem on Mobile
-
