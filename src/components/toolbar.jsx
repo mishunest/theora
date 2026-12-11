@@ -26,7 +26,6 @@ import {
   Pilcrow,
   ListCollapse,
   Save,
-  Share,
   Maximize,
   Clock,
   Calendar,
@@ -163,23 +162,6 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
             editorInstance.commands.addTextColor({ color: values[0] });
           }
         });
-        return true;
-      },
-    },
-    {
-      name: "share",
-      icon: <Share size={20} />,
-      action: async () => {
-        const content = editorInstance.getDocHTML();
-
-        if (navigator.share) {
-          await navigator.share({
-            title: title.value,
-            text: content,
-            url: location.origin,
-          });
-        } else showToolips("Web Share API is not supported in this browser", "alert");
-
         return true;
       },
     },

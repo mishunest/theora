@@ -12,10 +12,11 @@
 - Optimize for performance.
 - add PDF Export option.
 - enhance Keyboard Shortcuts.
-- Add Keyboard Settings rearrange
+- Add Keyboard Settings rearrange in settings
+- Rearrange Toolbar buttons
 - Make Application a pwa
-- Enhance Share Option on Mobiles
 - Add Folders
 - Update Settings Change effect
 - Add better English Words
 - Update About and Readme.md
+- Rename Application
