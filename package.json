@@ -12,16 +12,16 @@
     "@preact/signals": "^2.11.3",
     "dexie": "^4.4.7",
     "dexie-export-import": "^4.4.2",
+    "html2pdf": "^0.0.11",
     "lucide-preact": "^1.60.0",
-    "perfect-freehand": "^1.2.3",
     "preact": "^10.29.8",
     "prosekit": "^0.23.1",
-    "roughjs": "^4.6.6",
     "split.js": "^1.6.5",
     "wouter-preact": "^3.13.0"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
-    "vite": "^8.3.4"
+    "vite": "^8.3.4",
+    "vite-plugin-pwa": "^2.0.0"
   }
 }
