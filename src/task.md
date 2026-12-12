@@ -18,5 +18,4 @@
 - Add Folders
 - Update Settings Change effect
 - Add better English Words
-- Update About and Readme.md
-- make url real
+- Use Proper URLs

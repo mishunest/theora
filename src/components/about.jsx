@@ -11,7 +11,7 @@ const About = () => {
       <div className="about-content">
         <div>
           <h1 style="text-align: center;">About Theora</h1>
-          <h2 style="text-align: center;">Your notes stays yours.</h2>
+          <h2 style="text-align: center;">Your notes stay yours.</h2>
           <p>
             Theora is a simple, lightweight, and thoughtfully designed note-taking app built to make
             capturing and organizing your thoughts effortless.

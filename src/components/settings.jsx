@@ -19,7 +19,6 @@ const SettingsCard = ({ name, settings }) => {
     const max = settings.value[property].max;
 
     settings.value = { ...settings.value, [property]: { type, value: update, max } };
-    notify();
   };
 
   const handleSwitchChange = (e) => {
@@ -27,7 +26,6 @@ const SettingsCard = ({ name, settings }) => {
     const update = e.target.checked;
 
     settings.value = { ...settings.value, [property]: { type: "switch", value: update } };
-    notify();
   };
 
   const handleColorChange = (e) => {
@@ -35,7 +33,6 @@ const SettingsCard = ({ name, settings }) => {
     const update = e.target.value;
 
     settings.value = { ...settings.value, [property]: { type: "color", value: update } };
-    notify();
   };
 
   const handleSelectChange = (e) => {
@@ -44,7 +41,6 @@ const SettingsCard = ({ name, settings }) => {
     const options = settings.value[property].options;
 
     settings.value = { ...settings.value, [property]: { type: "select", value: update, options } };
-    notify();
   };
 
   return (

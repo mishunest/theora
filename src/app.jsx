@@ -1,5 +1,6 @@
 import { Show, useSignalRef } from "@preact/signals/utils";
 import { lazy, Suspense } from "preact/compat";
+import { effect } from "@preact/signals";
 import { useEffect } from "preact/hooks";
 import { Router, Route, Switch } from "wouter-preact";
 import { useHashLocation } from "wouter-preact/use-hash-location";
@@ -30,18 +31,15 @@ const Editor = lazy(() => import("./components/editor.jsx"));
 const Settings = lazy(() => import("./components/settings.jsx"));
 const About = lazy(() => import("./components/about.jsx"));
 
+// Helper Functions
+const applyDarkMode = () => applyTheme(appearance.value["Dark Theme"].value, "dark");
+const applyLightMode = () => applyTheme(appearance.value["Light Theme"].value);
+
 const App = () => {
   const startX = useSignalRef(0);
   const startY = useSignalRef(0);
 
   useEffect(() => {
-    const applyDarkMode = () => {
-      applyTheme(appearance.value["Dark Theme"].value, "dark");
-    };
-    const applyLightMode = () => {
-      applyTheme(appearance.value["Light Theme"].value);
-    };
-
     // Loading Settings from LocalStorage
     if (localStorage.getItem("settings_saved") === "true") {
       general.value = JSON.parse(localStorage.getItem("settings_general"));
@@ -49,31 +47,6 @@ const App = () => {
       editor.value = JSON.parse(localStorage.getItem("settings_editor"));
       keyboardShortcuts.value = JSON.parse(localStorage.getItem("settings_keyboardShortcuts"));
     }
-
-    // Applying Settings to Application
-    if (appearance.value["Theme"].value == "System") {
-      const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-
-      if (isDark) applyDarkMode();
-      else applyLightMode();
-    } else if (appearance.value["Theme"].value == "Light") applyLightMode();
-    else if (appearance.value["Theme"].value == "Dark") applyDarkMode();
-
-    // Applying Font Family
-    document.documentElement.style.setProperty(
-      "--font-family",
-      appearance.value["Interface Font"].value,
-    );
-    document.documentElement.style.setProperty(
-      "--editor-font-family",
-      editor.value["Editor Font"].value,
-    );
-
-    // font size
-    document.documentElement.style.setProperty(
-      "--font-size",
-      appearance.value["Font Size"].value + "px",
-    );
 
     const errorHandler = (e) => {
       console.log(e);
@@ -134,6 +107,36 @@ const App = () => {
     };
   }, []);
 
+  // Effect for Settings, Supports Live Update
+  effect(() => {
+    // Applying Settings to Application
+    if (appearance.value["Theme"].value == "System") {
+      const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+      if (isDark) applyDarkMode();
+      else applyLightMode();
+    } else if (appearance.value["Theme"].value == "Light") applyLightMode();
+    else if (appearance.value["Theme"].value == "Dark") applyDarkMode();
+
+    // Applying Font Family
+    document.documentElement.style.setProperty(
+      "--font-family",
+      appearance.value["Interface Font"].value,
+    );
+    document.documentElement.style.setProperty(
+      "--editor-font-family",
+      editor.value["Editor Font"].value,
+    );
+
+    // font size
+    document.documentElement.style.setProperty(
+      "--font-size",
+      appearance.value["Font Size"].value + "px",
+    );
+  });
+
+
+  // Event Handlers
   const handleTouchStart = (e) => {
     if (isZenMode.value) return;
     startX.current = e.changedTouches[0].clientX;
