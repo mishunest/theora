@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/mishunest/theora">GitHub Repository</a> •
-  <a href="https://example.com/">Try Demo</a>
+  <a href="https://theora-m.vercel.app/">Try Demo</a>
 </p>
 
 <p align="center">
@@ -96,7 +96,7 @@ Browser support targets modern browsers. If you encounter compatibility problems
 
 Visit the Theora demo:
 
-[Open Theora Demo](https://example.com/)
+[Open Theora Demo](https://theora-m.vercel.app/)
 
 No registration required.
 
@@ -152,7 +152,6 @@ Theora is built using modern web technologies.
 | Split.js     | Resizable layouts                         |
 | Dexie.js     | IndexedDB database management             |
 | Vite         | Development and build tooling             |
-| Neutralinojs | Native Desktop Binary Packaging & Runtime |
 
 ## Contributing
 

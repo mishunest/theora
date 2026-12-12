@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yourdomain.com/sitemap.xmls
+Sitemap: https://theora-m.vercel.app/sitemap.xmls
