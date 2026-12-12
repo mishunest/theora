@@ -122,7 +122,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       action: () => {
         const fields = [{ type: "color", value: "#FFFFFF", name: "Color Picker" }];
 
-        askInput("Pick a Color", fields).then(( {action, values} ) => {
+        askInput("Pick a Color", fields).then(({ action, values }) => {
           if (action == "ok" && values.length !== 0) {
             editorInstance.commands.addTextColor({ color: values[0] });
           }

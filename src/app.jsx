@@ -135,7 +135,6 @@ const App = () => {
     );
   });
 
-
   // Event Handlers
   const handleTouchStart = (e) => {
     if (isZenMode.value) return;

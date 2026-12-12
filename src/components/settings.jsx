@@ -140,7 +140,6 @@ const Settings = () => {
       const [data, error] = await safeRun(async () => {
         await importDatabase(input.files[0]);
         showToolips("Notes Imported Sucessfully.");
-        
       }, "Error While Opening File Manager");
     };
 
