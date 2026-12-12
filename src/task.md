@@ -16,6 +16,5 @@
 - Rearrange Toolbar buttons
 - Make Application a PWA
 - Add Folders
-- Update Settings Change effect
 - Add better English Words
 - Use Proper URLs

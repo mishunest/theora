@@ -60,7 +60,6 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       icon: <Undo2 size={20} />,
       action: () => editorInstance.commands.undo(),
     },
-
     {
       name: "redo",
       icon: <Redo2 size={20} />,
@@ -88,6 +87,112 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       icon: <Strikethrough size={20} />,
       action: () => editorInstance.commands.toggleStrike(),
     },
+    {
+      name: "paragraph",
+      icon: <Pilcrow size={20} />,
+      action: () => editorInstance.commands.setParagraph(),
+    },
+    {
+      name: "highlight",
+      icon: <Highlighter size={20} />,
+      action: () => editorInstance.commands.toggleHighlight(),
+    },
+    {
+      name: "add-link",
+      icon: <Link size={20} />,
+      action: () => {
+        const fields = [{ type: "url", placeholder: "Enter Your Link", name: "Link" }];
+
+        askInput("Add Link", fields).then(({ action, values }) => {
+          if (action === "ok" && values.length !== 0) {
+            editorInstance.commands.toggleLink({ href: values[0] });
+          }
+        });
+        return true;
+      },
+    },
+    {
+      name: "remove-link",
+      icon: <Unlink size={20} />,
+      action: () => editorInstance.commands.removeLink(),
+    },
+    {
+      name: "text-color",
+      icon: <Palette size={20} />,
+      action: () => {
+        const fields = [{ type: "color", value: "#FFFFFF", name: "Color Picker" }];
+
+        askInput("Pick a Color", fields).then(( {action, values} ) => {
+          if (action == "ok" && values.length !== 0) {
+            editorInstance.commands.addTextColor({ color: values[0] });
+          }
+        });
+        return true;
+      },
+    },
+
+    // Headings
+    {
+      name: "heading-1",
+      icon: <Heading1 size={20} />,
+      action: () => editorInstance.commands.setHeading({ level: 1 }),
+    },
+    {
+      name: "heading-2",
+      icon: <Heading2 size={20} />,
+      action: () => editorInstance.commands.setHeading({ level: 2 }),
+    },
+    {
+      name: "heading-3",
+      icon: <Heading3 size={20} />,
+      action: () => editorInstance.commands.setHeading({ level: 3 }),
+    },
+
+    // Lists
+    {
+      name: "bullet-list",
+      icon: <List size={20} />,
+      action: () => editorInstance.commands.toggleList({ kind: "bullet" }),
+    },
+    {
+      name: "ordered-list",
+      icon: <ListOrdered size={20} />,
+      action: () => editorInstance.commands.toggleList({ kind: "ordered" }),
+    },
+    {
+      name: "task-list",
+      icon: <ListChecks size={20} />,
+      action: () => editorInstance.commands.toggleList({ kind: "task" }),
+    },
+    {
+      name: "toggle-list",
+      icon: <ListCollapse size={20} />,
+      action: () => editorInstance.commands.toggleList({ kind: "toggle" }),
+    },
+
+    // Alignment
+    {
+      name: "align-left",
+      icon: <AlignLeft size={20} />,
+      action: () => editorInstance.commands.setTextAlign("left"),
+    },
+    {
+      name: "align-center",
+      icon: <AlignCenter size={20} />,
+      action: () => editorInstance.commands.setTextAlign("center"),
+    },
+    {
+      name: "align-right",
+      icon: <AlignRight size={20} />,
+      action: () => editorInstance.commands.setTextAlign("right"),
+    },
+    {
+      name: "align-justify",
+      icon: <AlignJustify size={20} />,
+      action: () => editorInstance.commands.setTextAlign("justify"),
+    },
+
+    // Methods
     {
       name: "save",
       icon: <Save size={20} />,
@@ -118,25 +223,8 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
         return true;
       },
     },
-    {
-      name: "add-link",
-      icon: <Link size={20} />,
-      action: () => {
-        const fields = [{ type: "url", placeholder: "Enter Your Link", name: "Link" }];
 
-        askInput("Add Link", fields).then(({ action, values }) => {
-          if (action === "ok" && values.length !== 0) {
-            editorInstance.commands.toggleLink({ href: values[0] });
-          }
-        });
-        return true;
-      },
-    },
-    {
-      name: "remove-link",
-      icon: <Unlink size={20} />,
-      action: () => editorInstance.commands.removeLink(),
-    },
+    // Images and Files
     {
       name: "add-image",
       icon: <ImagePlus size={20} />,
@@ -151,20 +239,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
         return true;
       },
     },
-    {
-      name: "text-color",
-      icon: <Palette size={20} />,
-      action: () => {
-        const fields = [{ type: "color", value: "#FFFFFF", name: "Color Picker" }];
 
-        askInput("Pick a Color", fields).then((action, values) => {
-          if (action === "ok" && values.length !== 0) {
-            editorInstance.commands.addTextColor({ color: values[0] });
-          }
-        });
-        return true;
-      },
-    },
     // Tables
     {
       name: "table",
@@ -235,48 +310,17 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       icon: <Split size={20} />,
       action: () => editorInstance.commands.splitTableCell(),
     },
-    {
-      name: "paragraph",
-      icon: <Pilcrow size={20} />,
-      action: () => editorInstance.commands.setParagraph(),
-    },
-    // Headings
-    {
-      name: "heading-1",
-      icon: <Heading1 size={20} />,
-      action: () => editorInstance.commands.setHeading({ level: 1 }),
-    },
-    {
-      name: "heading-2",
-      icon: <Heading2 size={20} />,
-      action: () => editorInstance.commands.setHeading({ level: 2 }),
-    },
-    {
-      name: "heading-3",
-      icon: <Heading3 size={20} />,
-      action: () => editorInstance.commands.setHeading({ level: 3 }),
-    },
 
-    // Lists
+    // Date and Time
     {
-      name: "bullet-list",
-      icon: <List size={20} />,
-      action: () => editorInstance.commands.toggleList({ kind: "bullet" }),
+      name: "date",
+      icon: <Calendar size={20} />,
+      action: () => editorInstance.commands.insertText({ text: new Date().toLocaleDateString() }),
     },
     {
-      name: "ordered-list",
-      icon: <ListOrdered size={20} />,
-      action: () => editorInstance.commands.toggleList({ kind: "ordered" }),
-    },
-    {
-      name: "task-list",
-      icon: <ListChecks size={20} />,
-      action: () => editorInstance.commands.toggleList({ kind: "task" }),
-    },
-    {
-      name: "toggle-list",
-      icon: <ListCollapse size={20} />,
-      action: () => editorInstance.commands.toggleList({ kind: "toggle" }),
+      name: "time",
+      icon: <Clock size={20} />,
+      action: () => editorInstance.commands.insertText({ text: new Date().toLocaleTimeString() }),
     },
 
     // Blocks
@@ -294,43 +338,6 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       name: "horizontal-rule",
       icon: <Minus size={20} />,
       action: () => editorInstance.commands.insertHorizontalRule(),
-    },
-    {
-      name: "highlight",
-      icon: <Highlighter size={20} />,
-      action: () => editorInstance.commands.toggleHighlight(),
-    },
-    {
-      name: "date",
-      icon: <Calendar size={20} />,
-      action: () => editorInstance.commands.insertText({ text: new Date().toLocaleDateString() }),
-    },
-    {
-      name: "time",
-      icon: <Clock size={20} />,
-      action: () => editorInstance.commands.insertText({ text: new Date().toLocaleTimeString() }),
-    },
-
-    // Alignment
-    {
-      name: "align-left",
-      icon: <AlignLeft size={20} />,
-      action: () => editorInstance.commands.setTextAlign("left"),
-    },
-    {
-      name: "align-center",
-      icon: <AlignCenter size={20} />,
-      action: () => editorInstance.commands.setTextAlign("center"),
-    },
-    {
-      name: "align-right",
-      icon: <AlignRight size={20} />,
-      action: () => editorInstance.commands.setTextAlign("right"),
-    },
-    {
-      name: "align-justify",
-      icon: <AlignJustify size={20} />,
-      action: () => editorInstance.commands.setTextAlign("justify"),
     },
   ];
 
