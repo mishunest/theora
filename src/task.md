@@ -1,5 +1,5 @@
 <!-- This file is only for development purpose and helps me track for features and future updates. -->
-<!-- Add features here that you want in Vnotes. -->
+<!-- Add features here that you want in Theora. -->
 
 ## Future Updates
 
@@ -19,4 +19,4 @@
 - Update Settings Change effect
 - Add better English Words
 - Update About and Readme.md
-- Rename Application
+- make url real

@@ -14,8 +14,8 @@ const Home = () => {
   return (
     <div className="home">
       <img className="logo" src={logo} alt="App Icon" />
-      <h1>Welcome to VNotes</h1>
-      <h3>You Notes Stays Yours.</h3>
+      <h1>Welcome to Theora</h1>
+      <h3>You Notes Stay Yours.</h3>
       <p>A personal space for your thoughts, ideas, and everything worth remembering.</p>
       <button type="button" className="btn-primary" onClick={() => navigate("/editor")}>
         <Plus size={15} />

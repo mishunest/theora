@@ -122,7 +122,7 @@ const Settings = () => {
       const link = document.createElement("a");
       link.href = url;
       link.style.display = "hidden";
-      link.download = "vnotes-backup.json";
+      link.download = "theora-backup.json";
 
       document.body.appendChild(link);
       link.click();

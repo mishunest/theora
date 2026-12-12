@@ -1,6 +1,6 @@
 import { Dexie, liveQuery } from "dexie";
 
-const db = new Dexie("VNotes");
+const db = new Dexie("Theora");
 db.version(1).stores({
   notes: "++id, title",
   content: "++id, noteid, content",

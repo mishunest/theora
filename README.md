@@ -1,7 +1,7 @@
-<h1 align="center">VNotes</h1>
+<h1 align="center">Theora</h1>
 
 <p align="center">
-  <img src="./public/favicon.svg" alt="VNotes Logo" width="120" />
+  <img src="./public/favicon.svg" alt="Theora Logo" width="120" />
 </p>
 
 <h3 align="center">Your notes stay yours.</h3>
@@ -13,20 +13,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vishu-coder-web/vnotes">GitHub Repository</a> •
-  <a href="https://vnotes-vishu.vercel.app/">Try Demo</a> •
-  <a href="https://github.com/vishu-coder-web/vnotes/releases">Download</a>
+  <a href="https://github.com/mishunest/theora">GitHub Repository</a> •
+  <a href="https://example.com/">Try Demo</a>
 </p>
 
 <p align="center">
-  <strong>v0.1.0-alpha</strong> · First Major Pre-release
+  <strong>v0.1.0</strong> · First Major Pre-release
 </p>
 
 ---
 
 ## ⚠️ Important: Pre-release Software
 
-VNotes is currently in its **early alpha stage.**
+Theora is currently in its **early alpha stage.**
 
 This release is intended for testing and early feedback. You may encounter bugs, unexpected behavior, incomplete features, and breaking changes.
 
@@ -36,23 +35,23 @@ This release is intended for testing and early feedback. You may encounter bugs,
 - Do not rely on this release as the sole storage location for important notes.
 - Always maintain backups of your notes.
 
-Use at your own risk. VNotes is not yet considered stable production software.
+Use at your own risk. Theora is not yet considered stable production software.
 
 ---
 
-## What is VNotes?
+## What is Theora?
 
-VNotes is a modern, lightweight notes application built with a focus on simplicity, performance, and privacy.
+Theora is a modern, lightweight notes application built with a focus on simplicity, performance, and privacy.
 
 It provides a rich-text editing experience while keeping resource consumption low.
 
-Your notes belong to you. That's the philosophy behind VNotes.
+Your notes belong to you. That's the philosophy behind Theora.
 
-Unlike cloud-dependent note-taking applications, VNotes follows a local-first approach. Your notes are stored directly on your device using IndexedDB.
+Unlike cloud-dependent note-taking applications, Theora follows a local-first approach. Your notes are stored directly on your device using IndexedDB.
 
 No accounts. No subscriptions. No cloud storage.
 
-Just open VNotes and start writing.
+Just open Theora and start writing.
 
 ## Features
 
@@ -69,11 +68,11 @@ Just open VNotes and start writing.
 
 ## Future development
 
-VNotes is actively being developed. More features, improvements, and editor capabilities are planned.
+Theora is actively being developed. More features, improvements, and editor capabilities are planned.
 
 ## Privacy & Data Ownership
 
-Privacy isn't an optional feature in VNotes. It's part of its core philosophy.
+Privacy isn't an optional feature in Theora. It's part of its core philosophy.
 
 - Your notes are stored locally on your device.
 - IndexedDB is used for local data storage.
@@ -81,23 +80,23 @@ Privacy isn't an optional feature in VNotes. It's part of its core philosophy.
 - No account or registration required.
 - No dependence on a cloud service to access your notes.
 
-VNotes is designed to be serverless and local-first.
+Theora is designed to be serverless and local-first.
 
-**Your notes stays yours.**
+**Your notes stay yours.**
 
 ## Platforms
 
-VNotes is primarily a **web application.**
+Theora is primarily a **web application.**
 
 Browser support targets modern browsers. If you encounter compatibility problems, please report them through GitHub Issues.
 
 ## Getting Started
 
-### Use VNotes Online
+### Use Theora Online
 
-Visit the VNotes demo:
+Visit the Theora demo:
 
-[Open VNotes Demo](https://vnotes-vishu.vercel.app/)
+[Open Theora Demo](https://example.com/)
 
 No registration required.
 
@@ -108,8 +107,8 @@ Make sure you have Node.js and npm installed.
 #### Clone the repository:
 
 ```bash
-git clone https://github.com/vishu-coder-web/vnotes.git
-cd vnotes
+git clone https://github.com/mishunest/theora.git
+cd theora
 ```
 
 ##### Install dependencies:
@@ -134,15 +133,15 @@ Refer to the repository for any additional platform-specific build instructions.
 
 ## Screenshots
 
-Screenshots of VNotes are available in the **"public/" directory.**
+Screenshots of Theora are available in the **"public/screenshots" directory.**
 
-![ScreenShot 1](./public/vnotes_1.png)
-![ScreenShot 2](./public/vnotes_2.png)
-![ScreenShot 3](./public/vnotes_3.png)
+![ScreenShot 1](./public/screenshots/theora_1.png)
+![ScreenShot 2](./public/screenshots/theora_2.png)
+![ScreenShot 3](./public/screenshots/theora_3.png)
 
 ## Technology Stack
 
-VNotes is built using modern web technologies.
+Theora is built using modern web technologies.
 
 | Technology   | Purpose                                   |
 | ------------ | ----------------------------------------- |
@@ -178,11 +177,11 @@ Human-written code or AI-assisted code contributions are allowed. Fully AI-gener
 
 ## Repository:
 
-https://github.com/vishu-coder-web/vnotes
+https://github.com/mishunest/theora
 
 ## License
 
-VNotes is open source and licensed under the GNU General Public License v3.0.
+Theora is open source and licensed under the Apache License 2.0.
 
 See the "LICENSE" file in the repository for the complete license terms.
 
@@ -190,9 +189,9 @@ See the "LICENSE" file in the repository for the complete license terms.
 
 **Vishu Coder**
 
-**GitHub**: [@vishu-coder-web](https://github.com/vishu-coder-web)
+**GitHub**: [@mishunest](https://github.com/mishunest)
 
-VNotes is independently developed and maintained by Vishu Coder.
+Theora is independently developed and maintained by Vishu Coder.
 
 ---
 
@@ -200,12 +199,12 @@ VNotes is independently developed and maintained by Vishu Coder.
 
 This README.md was prepared with assistance from ChatGPT and reviewed for clarity, accuracy, and consistency.
 
-VNotes is a human-led software project, designed, developed, and maintained by human developers. AI tools may be used to assist with development workflows, but the architecture, engineering decisions, implementation, and overall direction remain human-driven.
+Theora is a human-led software project, designed, developed, and maintained by human developers. AI tools may be used to assist with development workflows, but the architecture, engineering decisions, implementation, and overall direction remain human-driven.
 
 ---
 
 <p align="center">
-  <strong>VNotes — Your notes stays yours.</strong>
+  <strong>Theora — Your notes stay yours.</strong>
   <br />
   Made with care by Vishu Coder.
 </p>
