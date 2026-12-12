@@ -1,14 +1,14 @@
 import { signal } from "@preact/signals";
 
-// Global Variables (Without Signals)
+// Global variables (without signals)
 export const splashScreenAnimation = 2000;
 
-// Global Variables (With Signals)
-export const currentOpenedNote = signal(0); // note.id, it should be a string, use 0 for no note opened.
+// Global variables (with signals)
+export const currentOpenedNote = signal(0); // Active note ID (must be a string; use "0" when no note is open).
 export const isLoaded = signal(false);
 export const isZenMode = signal(false);
-export const isSidebarOpen = signal(false); // for mobile devices only
-export const toolipsData = signal({ type: "", message: "" }); // use type: info or type: alert to change the icon of toolips
+export const isSidebarOpen = signal(false); // For mobile devices only.
+export const toolipsData = signal({ type: "", message: "" }); // Set type to "info" or "alert" to change the tooltip icon.
 export const dialogData = signal({ isOpen: false, title: "", desc: "" });
 export const inputBoxData = signal({ isOpen: false, title: "", fields: [] });
 export const shortcuts = signal(
@@ -27,7 +27,7 @@ export const shortcuts = signal(
 
 export const isMobile = signal(window.matchMedia("(max-width: 767px)").matches);
 
-// listening to changes
+// Listen for state changes.
 const mediaQuery = window.matchMedia("(max-width: 767px)");
 mediaQuery.addEventListener("change", (e) => {
   isMobile.value = e.matches;

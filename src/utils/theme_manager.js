@@ -23,5 +23,5 @@ export const applyTheme = async (name, style = "light", givenTheme = null) => {
     return;
   }
 
-  showToolips("Theme not Found.");
+  showToolips("Theme not found. Falling back to default theme.");
 };

@@ -35,7 +35,7 @@ import Toolbar from "./toolbar.jsx";
 const EditorContent = ({ saveNote, editorInstance, status }) => {
   const timer = useSignalRef(null);
 
-  // logic for basic autosave.
+  // logic for autosave using debounce.
   const scheduleSave = () => {
     if (timer.current) {
       clearTimeout(timer.current);
@@ -75,7 +75,7 @@ const Editor = () => {
 
     showDialog(
       "Delete Note",
-      `Are you sure you want to delete "${title.value}"? This cannot be undone.`,
+      `Are you sure you want to delete "${title.value}"? This action cannot be undone.`,
     ).then(async (action) => {
       if (action !== "ok") return;
 
@@ -88,7 +88,7 @@ const Editor = () => {
       title.value = "";
       status.value = "Unsaved";
 
-      showToolips("Note deleted successfully");
+      showToolips("Your note has been deleted.");
     });
   };
 
@@ -129,7 +129,7 @@ const Editor = () => {
     if (isMobile.value === false) {
       const [splitInstance, error] = await safeRun(
         () => Split(["#sb", "#editor"], { sizes: [20, 80], gutterSize: 5, cursor: "pointer" }),
-        "Unable to Load Sidebar.",
+        "Unable to load Sidebar.",
         false,
       );
     }

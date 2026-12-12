@@ -1,6 +1,6 @@
 import { signal } from "@preact/signals";
 
-// Default Settings of app
+// Default application settings.
 export const general = signal({
   language: { type: "select", value: "English", options: ["English"] },
 });

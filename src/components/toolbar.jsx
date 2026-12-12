@@ -101,7 +101,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       name: "add-link",
       icon: <Link size={20} />,
       action: () => {
-        const fields = [{ type: "url", placeholder: "Enter Your Link", name: "Link" }];
+        const fields = [{ type: "url", placeholder: "Enter a link", name: "Link" }];
 
         askInput("Add Link", fields).then(({ action, values }) => {
           if (action === "ok" && values.length !== 0) {
@@ -203,7 +203,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       icon: <Maximize size={20} />,
       action: () => {
         isZenMode.value = !isZenMode.value;
-        showToolips(`Zen Mode is ${isZenMode.value ? "On" : "Off"}`);
+        showToolips(`Zen mode ${isZenMode.value ? "enabled" : "disabled"}`);
         return true;
       },
     },
@@ -214,10 +214,10 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
         if (disableReadonly) {
           disableReadonly?.();
           disableReadonly = null;
-          showToolips("Reading Mode is Off");
+          showToolips("Reading mode disabled");
         } else {
           disableReadonly = editorInstance.use(defineReadonly());
-          showToolips("Reading Mode is On");
+          showToolips("Reading mode enabled");
         }
 
         return true;
@@ -229,7 +229,7 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
       name: "add-image",
       icon: <ImagePlus size={20} />,
       action: () => {
-        const fields = [{ type: "url", placeholder: "Enter Your Image Url", name: "Image Url" }];
+        const fields = [{ type: "url", placeholder: "Enter an image URL", name: "Image Url" }];
 
         askInput("Add Image", fields).then(({ action, values }) => {
           if (action === "ok" && values.length !== 0) {
@@ -251,14 +251,14 @@ const Toolbar = ({ editorInstance, saveNote, title }) => {
             name: "Rows",
             max: "100",
             min: "1",
-            placeholder: "Enter Rows (0-100)",
+            placeholder: "Enter rows (1–100)",
           },
           {
             type: "number",
             name: "Columns",
             max: "20",
             min: "1",
-            placeholder: "Enter Columns (0-20)",
+            placeholder: "Enter columns (1–20)",
           },
         ];
 

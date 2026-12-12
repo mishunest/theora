@@ -97,16 +97,16 @@ const Settings = () => {
   });
 
   const deleteAllNote = () => {
-    showDialog("Delete All Notes", "Do You really Want to Delete All Notes").then(
+    showDialog("Delete All Notes", "Are you sure you want to delete all of your notes? This action cannot be undone.").then(
       async (action) => {
         if (action !== "ok") return;
 
         const [_, error] = await safeRun(
           async () => await deleteAllNotesDB(),
-          "Failed to Delete Notes.",
+          "Failed to delete notes.",
         );
 
-        if (!error) showToolips("Notes Deleted Sucessfully");
+        if (!error) showToolips("All notes deleted.");
       },
     );
   };
@@ -128,7 +128,7 @@ const Settings = () => {
       URL.revokeObjectURL(url);
     });
 
-    if (!error) showToolips("Notes Exported Successfully.");
+    if (!error) showToolips("Your notes have been exported.");
   };
 
   const importNotes = () => {
@@ -139,11 +139,11 @@ const Settings = () => {
     input.onchange = async () => {
       const [data, error] = await safeRun(async () => {
         await importDatabase(input.files[0]);
-        showToolips("Notes Imported Sucessfully.");
-      }, "Error While Opening File Manager");
+        showToolips("Your notes have been imported.");
+      }, "Failed to import notes.");
     };
 
-    input.oncancel = () => showToolips("Action Canceled");
+    input.oncancel = () => showToolips("Action canceled.");
 
     input.click();
   };
@@ -165,12 +165,12 @@ const Settings = () => {
           </div>
 
           <div className="setting" onClick={exportNotes}>
-            <p className="text">Export All Note</p>
+            <p className="text">Export All Notes</p>
             <button className="settings-btn warning">Export</button>
           </div>
 
           <div className="setting" onClick={importNotes}>
-            <p className="text">Import Notes by File</p>
+            <p className="text">Import Notes from File</p>
             <button className="settings-btn warning">Import</button>
           </div>
         </div>

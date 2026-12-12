@@ -6,9 +6,9 @@ db.version(1).stores({
   content: "++id, noteid, content",
 });
 
-// all CURD functions of this file must end with 'DB' surffix.
-// this file just exports functions for crud and does not handle UI logic.
-// Always use safeRun for executing database related operations
+// All CRUD functions in this file must end with the 'DB' suffix.
+// This file only exports CRUD functions and does not handle UI logic.
+// Always use safeRun to execute database operations.
 
 export const getAllNotesDB = () => db.notes.toArray();
 export const searchNoteDB = (search) =>

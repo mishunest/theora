@@ -50,7 +50,7 @@ const App = () => {
 
     const errorHandler = (e) => {
       console.log(e);
-      showToolips(e.message || e.reason || "Something Went Wrong!", "alert");
+      showToolips(e.message || e.reason || "Something went wrong.", "alert");
     };
 
     const handle_shortcuts = (e) => {
@@ -103,13 +103,13 @@ const App = () => {
 
       localStorage.setItem("keyboard_shortcuts", JSON.stringify(shortcuts.value));
 
-      destroy(); // delete all keyboard shortcuts from ram.
+      destroy(); // Unregister all keyboard shortcuts and free memory.
     };
   }, []);
 
-  // Effect for Settings, Supports Live Update
+  // Reactive effect for settings (supports live updates).
   effect(() => {
-    // Applying Settings to Application
+    // Apply settings to the application.
     if (appearance.value["Theme"].value == "System") {
       const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
@@ -118,7 +118,7 @@ const App = () => {
     } else if (appearance.value["Theme"].value == "Light") applyLightMode();
     else if (appearance.value["Theme"].value == "Dark") applyDarkMode();
 
-    // Applying Font Family
+    // Apply font family
     document.documentElement.style.setProperty(
       "--font-family",
       appearance.value["Interface Font"].value,
@@ -128,7 +128,7 @@ const App = () => {
       editor.value["Editor Font"].value,
     );
 
-    // font size
+    // Apply font size
     document.documentElement.style.setProperty(
       "--font-size",
       appearance.value["Font Size"].value + "px",
@@ -145,14 +145,14 @@ const App = () => {
   const handleTouchEnd = (e) => {
     if (isZenMode.value) return;
 
-    // logic for click outside sidebar.
+    // Close sidebar when clicking outside.
     const sidebar = document.getElementById("sb");
 
     if (sidebar && !sidebar.contains(event.target)) {
       isSidebarOpen.value = false;
     }
 
-    // logic for touch events to toggle sidebar.
+    // Handle touch gestures to toggle the sidebar.
     const touch = e.changedTouches[0];
 
     const dx = touch.clientX - startX.current;
@@ -182,7 +182,7 @@ const App = () => {
               <Route path="/about" component={About} />
               <Route path="/settings" component={Settings} />
 
-              {/*No Page Found Component */}
+              {/* Page not found */}
               <Route component={NoPageFound} />
             </Switch>
           </Suspense>

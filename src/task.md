@@ -1,19 +1,17 @@
-<!-- This file is only for development purpose and helps me track for features and future updates. -->
-<!-- Add features here that you want in Theora. -->
+<!-- This file is for development purposes only and helps track features and future updates. -->
+<!-- Add features here that you want to implement in Theora. -->
+
 
 ## Future Updates
 
 ### Vision for Version v0.1.0
-- Get the core notes app ready
+- Get the core notes app ready.
 
 
 ### Vision for Version v0.2.0
 
-- Optimize for performance.
-- add PDF Export option.
-- enhance Keyboard Shortcuts.
-- Add Keyboard Settings rearrange in settings
-- Make Application a PWA
-- Add Folders
-- Add better English Words
-- Use Proper URLs
+- Add PDF export option.
+- Enhance keyboard shortcuts.
+- Rearrange keyboard settings inside the Settings page.
+- Add folders.
+- Use proper URLs.

@@ -11,7 +11,7 @@ const Splash = () => {
     // // Slash Screen Animation
     const animationTimeout = setTimeout(() => {
       isLoaded.value = true;
-      showToolips("Welcome to theora");
+      showToolips("Welcome to Theora 👋");
     }, splashScreenAnimation);
 
     return () => clearTimeout(animationTimeout);

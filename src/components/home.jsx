@@ -21,7 +21,6 @@ const Home = () => {
         <Plus size={15} />
         <span>Create New Note</span>
       </button>
-      {/* noPageFound.css */}
       <p>{__APP_VERSION__}</p>
     </div>
   );

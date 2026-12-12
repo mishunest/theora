@@ -1,6 +1,6 @@
 import { toolipsData, dialogData, inputBoxData } from "./notes.store.js";
 
-// helper functions for signals.
+// Helper functions for managing reactive signals.
 export const showToolips = (message, type = "info") => {
   if (message.trim().length === 0) return;
 

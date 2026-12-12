@@ -10,11 +10,10 @@ const NoPageFound = () => {
       <div className="blank-page">
         <h2>
           <span>404: </span>
-          <span>No Page Found!</span>
+          <span>Page not found</span>
         </h2>
         <h3>
-          <span>Try Going to </span>
-          <span>Home</span>
+          <span>The page you're looking for doesn't exist.</span>
         </h3>
         <button className="btn-primary" onClick={() => navigate("/")}>
           Go To Home

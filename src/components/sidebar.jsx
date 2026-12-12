@@ -43,7 +43,7 @@ const Sidebar = () => {
       },
       error: (e) => {
         console.log(e);
-        showToolips(e.message || e.reason || "Error While Loading Notes!", "alert");
+        showToolips(e.message || e.reason || "Failed to load notes.", "alert");
       },
     });
 
@@ -63,7 +63,7 @@ const Sidebar = () => {
       {/* Search box */}
       <div className="search">
         <input
-          placeholder="Search Notes"
+          placeholder="Search notes..."
           onSearch={searchNote}
           type="search"
           value={searchText.value}
