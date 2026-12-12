@@ -13,7 +13,6 @@
 - add PDF Export option.
 - enhance Keyboard Shortcuts.
 - Add Keyboard Settings rearrange in settings
-- Rearrange Toolbar buttons
 - Make Application a PWA
 - Add Folders
 - Add better English Words
