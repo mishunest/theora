@@ -10,6 +10,7 @@
 
 ### Vision for Version v0.2.0
 
+- Optimise for Performance
 - Add PDF export option.
 - Enhance keyboard shortcuts.
 - Rearrange keyboard settings inside the Settings page.
