@@ -24,7 +24,7 @@
 
 .fab-btn:hover,
 .fab-btn:active {
-  transform: scale(0.95);
+  transform: scale(0.87);
 }
 
 @media screen and (max-width: 767px) {
